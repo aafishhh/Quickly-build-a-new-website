@@ -6,6 +6,7 @@ Quickly build a new website — skill vault (skills added later)
 从一个模糊想法到上线网站，按这个链路依次用（每步产出交给下一步）：
 
 1. **new-website-ideation**（立项）— 有模糊想法时用。产出 `08-prd.md`（用户/痛点/凭什么赢/最小做啥）
+   - **buyer-voice-research**（用户需求证据，可按需与立项并行）— 用真实评论、用户反馈与替代方案验证痛点和购买心理；三份研究文件可交给 MVP、SEO、落地页和广告文案复用；现有产品也可单独使用。
 2. **mvp-scoping**（构造 MVP）— 立项清楚后用。产出页面类型清单 + 导航关系（只到页面类型层）
 3. **mvp-function-flow**（功能链路）— 页面类型定下后用。产出核心功能链路：动作链 + 每页承载的功能 + 功能↔页面映射（给单页块区当依据，不拆 UI）
 4. **页面块区家族**（定骨架）— 页面清单+功能链路定下后用。按页面类型选：
@@ -27,6 +28,7 @@ Quickly build a new website — skill vault (skills added later)
 | Skill | 用途 | 状态 |
 |---|---|---|
 | `skills/new-website-ideation` | 新网站/新产品立项（模糊想法 → 可立项的业务决策文档） | 已放入，逐个优化完善中 |
+| `skills/buyer-voice-research` | 买家声音（VoC）：真实证据 → JTBD 四力/购买阻力 → 有证据 ID 的原创文案库；支持增量复查 | 已收录 |
 | `skills/mvp-scoping` | 构造 MVP（立项范围 → 页面类型清单 + 导航关系，信息架构层面；单页块区/UI 由后续独立 skill 覆盖） | 已放入，逐个优化完善中 |
 | `skills/mvp-function-flow` | 核心功能链路（页面清单之后：核心动作链 + 每页承载的功能 + 功能↔页面映射，给单页块区当依据；不拆 UI） | 已放入，逐个优化完善中 |
 | `skills/page-block-blog` | 页面块区家族 · Blog（Blog 列表页 + 单篇文章页的块区通用模板，参考 worthcodes.com 提炼：列表=Hero+最新大卡+Popular侧栏+分类筛选+卡片网格；文章=面包屑+元信息+导语+封面+正文[左TOC目录导航（foreplay 滚动联动）\|正文\|右侧栏]+FAQ+Related+返回） | 已放入，逐个优化完善中 |

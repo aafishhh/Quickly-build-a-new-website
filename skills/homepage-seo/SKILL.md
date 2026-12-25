@@ -83,6 +83,10 @@ agent_created: true
 - **任何校验不过都停下来改，不许带病交付**
 - 不确定的事实、无法核实的数字先问用户，**不许编造**
 
+## 与买家声音研究衔接
+
+若已有 `buyer-voice-research` 的 `voc-evidence.md`、`buyer-psych.md` 和 `copy-bank.md`，优先复用真实用户需求、差异化与异议证据，避免虚构承诺；商业搜索意图、关键词、TDK 等仍依本 skill 校验。
+
 ## 与页面块区 skill 衔接
 
 - `page-block-home` 定「页面块区结构」（竞品调研选型：板块清单 + 顺序 + 每块样式）
